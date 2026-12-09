@@ -3,7 +3,7 @@
 > **Mémoire permanente du projet.** Ce fichier est mis à jour après chaque étape importante du
 > développement (voir la section [Comment tenir ce document à jour](#comment-tenir-ce-document-à-jour)).
 >
-> **Dernière mise à jour :** 25/11/2026 · **Version publiée prête :** **1.0.0** (versionCode 16,
+> **Dernière mise à jour :** 09/12/2026 · **Version publiée prête :** **1.0.0** (versionCode 16,
 > `com.echospeed.hoopbounce`) · **Fichiers :** `dist/HoopBounce-1.0.0-16-release.aab` (Google Play) et
 > `dist/HoopBounce-1.0.0-16-release.apk` (même version, pour tester) · **Version de test Android :**
 > `HoopBounce_Test_v15.apk` (1.12.1-test15) · **Saison en cours :** 🎄 **Noël** · **iOS :** projet Xcode prêt (`ios/`)
@@ -3062,6 +3062,38 @@ Légende : ✅ Terminé · 🟡 En cours · 🔴 À faire
 ---
 
 ## 11. Journal des modifications
+
+### 09/12/2026 — Play Console : vérification de l'AAB, guide écran par écran et kit d'import
+
+> Demande : remplir toute la Play Console jusqu'à la dernière validation, sans publier. Cette session (dans le
+> cloud) n'a accès ni à l'ordinateur du porteur du projet ni à un navigateur connecté à son compte Google : la
+> saisie dans la Console reste à faire, avec le guide et le kit ci-dessous. Rien n'a été envoyé ni publié.
+
+**Vérifié**
+- `dist/HoopBounce-1.0.0-16-release.aab` : package `com.echospeed.hoopbounce`, versionCode **16** (le plus
+  récent), versionName 1.0.0, minSdk 24, targetSdk 36, permission vibreur seule ; signature jarsigner valide avec
+  la clé d'import (SHA-256 `FF:D8:A3:32:…:7C:55`, identique à `native/release/upload-key.sha256`) ;
+  `BundleConfig.pb`, manifeste, ressources et dex présents ; **145 fichiers de jeu identiques au code actuel**,
+  sauf les 2 réglages voulus de la version publiée (`ads.js` sans annonce, boutons de pub masqués dans
+  `polish.css`). Aucun changement de jeu depuis : pas besoin de reconstruire.
+- Textes de la fiche (FR / EN / ES) dans les limites ; bannières 1024 × 500 PNG 24 bits ; 54 captures 1920 × 1080
+  JPEG < 8 Mo.
+
+**Corrigé**
+- Icônes Google Play `icon-512.png` et `icon-512-winter.png` : PNG **32 bits avec alpha** (exigence de la
+  Console ; elles étaient en 24 bits) — pixels identiques ; `render-assets.mjs` les produit désormais ainsi.
+
+**Ajouté**
+- `store/PLAY-CONSOLE.md` : guide écran par écran (création, tâches « Configurer votre application » avec les
+  réponses, catégorie et tags, fiche et traductions, version et signature par Google Play, avertissements
+  attendus, erreurs possibles et solutions) ; s'arrête avant « Envoyer pour examen ».
+- `store/tools/make-console-kit.mjs` → `build/HoopBounce-PlayConsole-kit.zip` (AAB, icônes, bannières, captures
+  rangées par appareil et par langue — 8 par appareil —, textes à coller, notes de version, documents). Sans clé.
+
+**Reste à faire (porteur du projet)**
+- Choisir l'e-mail public ; l'écrire dans `store/privacy-policy.html` et héberger la politique (URL).
+- Remplir la Play Console avec `store/PLAY-CONSOLE.md` (ou dans une session Claude lancée sur l'ordinateur, avec
+  le navigateur connecté) ; compte personnel récent : test fermé 12 testeurs × 14 jours avant la production.
 
 ### 25/11/2026 — Fiche Google Play : 18 captures, dont les 5 mondes avec leurs pièges
 

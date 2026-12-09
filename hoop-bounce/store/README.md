@@ -3,6 +3,7 @@
 | Fichier / dossier | Contenu |
 |---|---|
 | `PUBLICATION.md` | ★ **À lire en premier** : ce qui est prêt, et les seules actions qui restent dans la Play Console |
+| `PLAY-CONSOLE.md` | ★ Guide écran par écran pour remplir la Play Console (s'arrête avant « Envoyer pour examen ») |
 | `CHECKLIST.md` | Checklist complète : fiche, contenu de l'application, classification, sécurité des données, version, AAB, tests |
 | `LISTING.md` | Nom, description courte, description complète (FR, EN, ES), référencement (ASO), catégorie, tags |
 | `BRAND.md` | Identité visuelle officielle : palette, typographie, boutons, cartes, effets, illustrations, icône |
@@ -17,6 +18,7 @@
 | `tools/screenshots.mjs` | Régénère les captures dans le vrai jeu (`node store/tools/screenshots.mjs fr`) |
 | `tools/make-ghost.mjs` | Enregistre un vrai fantôme (pilote expert) pour la capture du Mode Fantôme |
 | `tools/find-traps.mjs` | Repère dans les niveaux les endroits où le plus de pièges sont visibles à la fois (captures des mondes) |
+| `tools/make-console-kit.mjs` | Assemble `build/HoopBounce-PlayConsole-kit.zip` : AAB, icône, bannières, captures par appareil, textes à coller |
 | `tools/check-listing.mjs` | Vérifie les longueurs des textes de la fiche |
 
 Construction de la version publiée : `node tools/build-release.mjs` → `dist/HoopBounce-1.0.0-16-release.aab` (Google

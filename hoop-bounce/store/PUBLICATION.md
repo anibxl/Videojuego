@@ -37,6 +37,9 @@
 
 ## 2. Ce qu'il reste à faire (manuellement) 🔑
 
+> Guide détaillé, écran par écran : **`store/PLAY-CONSOLE.md`** ; tous les fichiers à importer, rangés, dans
+> le kit `build/HoopBounce-PlayConsole-kit.zip` (`node store/tools/make-console-kit.mjs`).
+
 Environ une heure dans la Play Console, puis 14 jours de test fermé si le compte est personnel et récent.
 
 1. **Sauvegarder la clé d'import** : copier `native/release/keys/hoopbounce-release.jks` **et**

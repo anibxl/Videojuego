@@ -68,9 +68,9 @@ async function renderSvg(svg, size, out, { shape = 'square', transparent = false
 }
 
 // ─── Icônes de la fiche ──────────────────────────────────────────────────────
-await renderSvg(iconVariant('full'), 512, join(ROOT, 'store/icon/icon-512.png'));
+await renderSvg(iconVariant('full'), 512, join(ROOT, 'store/icon/icon-512.png'), { transparent: true }); // PNG 32 bits (avec alpha), exigé par Google Play
 await renderSvg(iconVariant('full'), 1024, join(ROOT, 'store/icon/icon-1024.png'));
-await renderSvg(iconVariant('full', iconWinter), 512, join(ROOT, 'store/icon/icon-512-winter.png'));
+await renderSvg(iconVariant('full', iconWinter), 512, join(ROOT, 'store/icon/icon-512-winter.png'), { transparent: true }); // PNG 32 bits (avec alpha), exigé par Google Play
 await renderSvg(iconVariant('full', iconWinter), 1024, join(ROOT, 'store/icon/icon-1024-winter.png'));
 
 // ─── Icônes Android ─────────────────────────────────────────────────────────
