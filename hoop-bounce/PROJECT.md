@@ -3090,8 +3090,12 @@ Légende : ✅ Terminé · 🟡 En cours · 🔴 À faire
 - `store/tools/make-console-kit.mjs` → `build/HoopBounce-PlayConsole-kit.zip` (AAB, icônes, bannières, captures
   rangées par appareil et par langue — 8 par appareil —, textes à coller, notes de version, documents). Sans clé.
 
+**Politique de confidentialité en ligne**
+- Branche `gh-pages` du dépôt (copie de `store/privacy-policy.html`, contact = issues GitHub, pas d'e-mail
+  personnel) → `https://anibxl.github.io/Videojuego/` une fois GitHub Pages activé (Settings › Pages).
+
 **Reste à faire (porteur du projet)**
-- Choisir l'e-mail public ; l'écrire dans `store/privacy-policy.html` et héberger la politique (URL).
+- Activer GitHub Pages (branche `gh-pages`) ; choisir l'e-mail public de la fiche.
 - Remplir la Play Console avec `store/PLAY-CONSOLE.md` (ou dans une session Claude lancée sur l'ordinateur, avec
   le navigateur connecté) ; compte personnel récent : test fermé 12 testeurs × 14 jours avant la production.
 

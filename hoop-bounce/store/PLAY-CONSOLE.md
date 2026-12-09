@@ -12,7 +12,7 @@
 | À décider | Pourquoi | Conseil |
 |---|---|---|
 | **Adresse e-mail publique** du jeu | obligatoire, affichée sur la fiche | une adresse dédiée (ex. `hoopbounce.contact@…`), pas l'adresse personnelle |
-| **Adresse (URL) de la politique de confidentialité** | obligatoire pour tout jeu | mettre l'e-mail choisi dans `store/privacy-policy.html` (4 fois `[E-MAIL DE CONTACT]`), puis l'héberger (GitHub Pages, Google Sites…) |
+| **Adresse (URL) de la politique de confidentialité** | obligatoire pour tout jeu | ✅ publiée sur la branche `gh-pages` du dépôt : **`https://anibxl.github.io/Videojuego/`** (à activer une fois : GitHub › Settings › Pages › Branch `gh-pages` / `(root)` › Save) ; contact : les issues du dépôt |
 
 ## 1. Créer l'application
 
@@ -21,6 +21,7 @@
 | Champ | Valeur |
 |---|---|
 | Nom de l'application | `Hoop Bounce` |
+| Nom du package (si demandé) | `com.echospeed.hoopbounce` › « Vérifier la disponibilité » |
 | Langue par défaut | Français (France) – fr-FR |
 | Application ou jeu | **Jeu** |
 | Sans frais ou payante | **Sans frais** (définitif) |
